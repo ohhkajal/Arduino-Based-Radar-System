@@ -1,0 +1,2 @@
+# Arduino Based Radar System
+Developed an Arduino-Based Radar System for object detection and distance measurement using Arduino, sensors, and Java for data visualization and processing. Implemented real-time scanning and signal monitoring to track nearby objects efficiently. The project enhanced skills in embedded systems, hardware integration, programming, problem-solving, and sensor-based automation while exploring practical IoT and radar applications.
