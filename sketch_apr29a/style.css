@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Links</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+  padding: 20px;
+}
+
+h2 {
+  color: #0066cc;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+a {
+  color: #cc0000;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  margin-top: 15px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+p {
+  margin-top: 20px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h2>Visit My Favorite Sites</h2>
+<ul>
+<li><a href="https://www.google.com/">Google</a></li>
+<li><a href="https://www.wikipedia.org">Wikipedia</a></li>
+</ul>
+<img src="https://via.placeholder.com/150" alt="Sample Image">
+<p>KAJAL NAYAK<br>UID: 23BCS10625</p>
+</body>
+</html>
